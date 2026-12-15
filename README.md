@@ -117,9 +117,8 @@ SMTP密码就是新用户的密码
 + 如果 Pmail 启动不了，有可能是vps自带的邮箱程序占用了25端口
 
 ```bash
-sudo systemctl stop postfix
-sudo systemctl stop exim
-sudo systemctl stop sendmail
+sudo chmod +x /root/Pmail-selfuse/stop-port25.sh && sudo /root/Pmail-selfuse/stop-port25.sh
+
 ```
 
 <br>
